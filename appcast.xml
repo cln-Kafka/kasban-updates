@@ -5,15 +5,15 @@
     <description>Kasban Admin Updates</description>
     <language>en</language>
     <item>
-      <title>Version 1.0.24+25</title>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Version 1.0.25+26</title>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure
-        url="https://github.com/cln-Kafka/kasban-updates/releases/download/v1.0.24/kasban_admin-1.0.24-windows.exe"
-        sparkle:version="1.0.24+25"
-        sparkle:shortVersionString="1.0.24"
+        url="https://github.com/cln-Kafka/kasban-updates/releases/download/v1.0.25/kasban_admin-1.0.25-windows.exe"
+        sparkle:version="1.0.25+26"
+        sparkle:shortVersionString="1.0.25"
         sparkle:os="windows"
         type="application/octet-stream"
-        length="16597697"
+        length="16599347"
       />
     </item>
   </channel>
